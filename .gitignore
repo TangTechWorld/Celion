@@ -1,0 +1,12 @@
+**/dist
+**/node_modules
+logs
+*.log
+*.tsbuildinfo
+.DS_Store
+**/.env.*
+
+# private working notes/envs
+/notes/
+*.private.md
+.dev.vars

@@ -1,0 +1,11 @@
+{
+  "name": "celion",
+  "version": "0.0.0",
+  "description": "The top-down view of everything you run — a live status board anything can update with one HTTP POST.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}
